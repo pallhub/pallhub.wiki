@@ -8,7 +8,7 @@ Some scripts are not published. _Some of these scripts are available_
 ...
 
 ### JS Script
-+ Panel API (Server for Web Admin Control) _[Alpha]_ 🔓
++ Panel API (ServerAPI for Web Admin Control) _[Alpha]_ 🔓
 + Notificationsystem _[v1.0]_ 🔓
 + Tablet and Phone _[v1.5]_ 🔓
 + Entity/Object World Streamers 🔒
