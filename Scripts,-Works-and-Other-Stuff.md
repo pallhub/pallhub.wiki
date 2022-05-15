@@ -13,7 +13,7 @@ Some scripts are not published. _Some of these scripts are available_
 + Entity/Object World Streamers 🔒
 + Object Streamers on Player 🔒
 + Support System (Admin) with GUI(Bug report System) _[v1.1]_ 🔒
-+ Animationmenu: favorite for GUI(circle menu) and Makro(Hotkey) _[v1.0]_ 🔒
++ Animationmenu: favorite for GUI(selection wheel) and Makro(Hotkey) _[v1.0]_ 🔒
 + Phone with App-System Like Google Play (But Simple) _[v1.4]_ 🔒
 + 24/7 Shop System _[v1.0]_ 🔓
 + Hacking System for Phone _[v1.3.3]_ 🔒
