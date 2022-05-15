@@ -8,7 +8,7 @@ Some scripts are not published. _Some of these scripts are available_
 ...
 
 ### JS Script
-+ [Panel API (ServerAPI for Web Admin Control) _[Alpha]_](https://github.com/pallhub/pall-panel-api/wiki) 🔓
++ [Panel API (ServerAPI for Web Admin Control) _[Alpha]_](https://github.com/pallhub/pall-panel-api/wiki) 🔒
 + Notificationsystem _[v1.0]_ 🔓
 + Tablet and Phone _[v1.5]_ 🔓
 + Entity/Object World Streamers 🔒
