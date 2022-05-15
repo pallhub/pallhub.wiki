@@ -20,7 +20,7 @@ Some scripts are not published. _Some of these scripts are available_
 + MDT-CAD System for Cops/Medic (Personnel files, filing system, criminal/Medic file) _[v0.9]_ 🔒
 + Faltbed System with GUI 🔒
 + Login (with woltLab or Discord) & Character selection (gui) 🔒
-+ Inventory System (w/GUI) _[v1.0.9]_ 🔒
++ Drag/Drop Inventory System (w/GUI) _[v1.0.9]_ 🔒
 
 
 _This list is not always up-to-date, just a small overview of some systems/scripts_
