@@ -1,10 +1,10 @@
 ## Script for ALT:V [JS]
 Some scripts are not published. _Some of these scripts are available_
 
-### GUIs with Script
+### GUIs with Script <sup style="font-size: 12px">published</sup>
 ...
 
-### GUIs without Script
+### GUIs without Script <sup style="font-size: 12px">published</sup>
 ...
 
 ### JS Script
